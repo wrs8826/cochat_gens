@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "chat-stats",
+      "version": "1.0.0",
+      "title": "聊天统计",
+      "digest": "1edc9762c46cba0bdfc873a2b7be8a1aa0b88a0d897d2bc90a669612a6f9e3c1",
+      "schema": 1,
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "description": "统计会话消息总数、发言人数和各成员发言条数。",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "origin": "CoChat",
+      "verification": [
+        "web",
+        "mobile-web",
+        "hot-install",
+        "live-counts",
+        "rollback",
+        "uninstall"
+      ]
+    },
+    {
+      "id": "chat-stats",
+      "version": "1.1.0",
+      "title": "聊天统计",
+      "digest": "b408df242859c7d9c8fffe52a26ecbfae89264e766bbd69368710ff91f67253c",
+      "schema": 1,
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "description": "在基础统计上增加真人与 AI 消息分布和各成员发言占比。",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "origin": "CoChat",
+      "verification": [
+        "web",
+        "mobile-web",
+        "hot-install",
+        "live-counts",
+        "rollback",
+        "uninstall"
+      ]
+    }
+  ]
+}

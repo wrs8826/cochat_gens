@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "chat-stats",
+  "version": "1.1.0",
+  "title": "聊天统计",
+  "slot": "chat.detail",
+  "source": "chat.activity",
+  "blocks": [
+    "totals",
+    "roleShare",
+    "senderShares"
+  ]
+}
