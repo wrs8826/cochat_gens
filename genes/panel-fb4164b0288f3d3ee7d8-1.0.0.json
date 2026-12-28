@@ -1,0 +1,16 @@
+{
+  "schema": 3,
+  "id": "panel-fb4164b0288f3d3ee7d8",
+  "version": "1.0.0",
+  "title": "聊天活跃度",
+  "slot": "chat.detail",
+  "source": "chat.activity",
+  "blocks": [
+    {
+      "kind": "compute",
+      "field": "activity",
+      "window": 60,
+      "formula": "100*activeMinutes/minutes"
+    }
+  ]
+}

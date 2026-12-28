@@ -47,5 +47,36 @@
         "uninstall"
       ]
     }
+  ],
+  "calculations": [
+    {
+      "schema": 3,
+      "id": "panel-fb4164b0288f3d3ee7d8",
+      "title": "聊天活跃度",
+      "version": "1.0.0",
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "digest": "6349fc52ef89af3b408ddd66e19651170f6e2bd3973188ea11a690b3d2ed6baa",
+      "description": "按有消息的自然分钟占比计算聊天活跃度，展示消息数量、时间分布和单分钟峰值。",
+      "origin": "CoChat",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "verification": [
+        "web",
+        "mobile-web",
+        "17-of-60-minutes",
+        "bounded-worker",
+        "timeout",
+        "uninstall"
+      ],
+      "sdk": "calculation-v1",
+      "example": {
+        "activeMinutes": 17,
+        "minutes": 60,
+        "resultPercent": 28.33
+      }
+    }
   ]
 }
