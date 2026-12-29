@@ -1,0 +1,55 @@
+{
+  "schema": 4,
+  "id": "drawing-dc8e8f4a34ee8d6642c3",
+  "version": "1.0.0",
+  "title": "消息趋势图",
+  "slot": "chat.detail",
+  "source": "chat.activity",
+  "blocks": [
+    {
+      "kind": "draw",
+      "field": "trend",
+      "window": 60,
+      "layers": [
+        {
+          "shape": "line",
+          "color": "leaf",
+          "x": "14+272*max(0,i-1)/max(1,n-1)",
+          "y": "140-120*prev/peak",
+          "x2": "14+272*i/max(1,n-1)",
+          "y2": "140-120*v/peak",
+          "weight": "3"
+        },
+        {
+          "shape": "circle",
+          "color": "accent",
+          "x": "14+272*i/max(1,n-1)",
+          "y": "140-120*v/peak",
+          "r": "5+picked*3"
+        }
+      ],
+      "events": [
+        {
+          "on": "hover",
+          "when": "always",
+          "action": "inspect"
+        },
+        {
+          "on": "leave",
+          "when": "always",
+          "action": "dismiss"
+        },
+        {
+          "on": "click",
+          "when": "always",
+          "action": "toggle"
+        },
+        {
+          "on": "click",
+          "when": "always",
+          "action": "cycle"
+        }
+      ]
+    }
+  ]
+}

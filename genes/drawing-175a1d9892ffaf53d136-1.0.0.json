@@ -1,0 +1,48 @@
+{
+  "schema": 4,
+  "id": "drawing-175a1d9892ffaf53d136",
+  "version": "1.0.0",
+  "title": "成员发言图",
+  "slot": "chat.detail",
+  "source": "chat.activity",
+  "blocks": [
+    {
+      "kind": "draw",
+      "field": "members",
+      "window": 0,
+      "layers": [
+        {
+          "shape": "circle",
+          "color": "role",
+          "x": "(col+0.5)*300/min(n,5)",
+          "y": "80+row*70-35*min(1,max(0,n-5))",
+          "r": "10+14*v/peak+picked*3"
+        },
+        {
+          "shape": "value",
+          "color": "paper",
+          "x": "(col+0.5)*300/min(n,5)",
+          "y": "80+row*70-35*min(1,max(0,n-5))",
+          "size": "13"
+        }
+      ],
+      "events": [
+        {
+          "on": "hover",
+          "when": "always",
+          "action": "inspect"
+        },
+        {
+          "on": "leave",
+          "when": "always",
+          "action": "dismiss"
+        },
+        {
+          "on": "click",
+          "when": "always",
+          "action": "toggle"
+        }
+      ]
+    }
+  ]
+}

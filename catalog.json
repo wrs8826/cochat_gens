@@ -78,5 +78,79 @@
         "resultPercent": 28.33
       }
     }
+  ],
+  "drawings": [
+    {
+      "schema": 4,
+      "id": "drawing-0bc28daa29c9ad57be0f",
+      "title": "消息分布图",
+      "version": "1.0.0",
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "digest": "881e7fc65f14223a7951962d3fb07f8394a1dc228ae4106c9cb7bdc36e579470",
+      "description": "最近 20 条消息点阵，点击定位",
+      "origin": "CoChat",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "verification": [
+        "web",
+        "mobile-web",
+        "drawing-probes",
+        "preview",
+        "install",
+        "locate-message"
+      ],
+      "sdk": "drawing-v1"
+    },
+    {
+      "schema": 4,
+      "id": "drawing-175a1d9892ffaf53d136",
+      "title": "成员发言图",
+      "version": "1.0.0",
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "digest": "9b547016af5178fc0d738b7043bb5ed3e4ee6c1caa38bff0197c53a02bce21a8",
+      "description": "成员发言气泡图，点击高亮",
+      "origin": "CoChat",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "verification": [
+        "web",
+        "mobile-web",
+        "drawing-probes",
+        "preview",
+        "install",
+        "keyboard-select"
+      ],
+      "sdk": "drawing-v1"
+    },
+    {
+      "schema": 4,
+      "id": "drawing-dc8e8f4a34ee8d6642c3",
+      "title": "消息趋势图",
+      "version": "1.0.0",
+      "slot": "chat.detail",
+      "source": "chat.activity",
+      "digest": "7d081d4d47ee015304a8ead80b144c15e22112edd62a6b54c150345064853f99",
+      "description": "近 60 分钟消息折线图，点击切换真人和 AI",
+      "origin": "CoChat",
+      "dependencies": [],
+      "permissions": [
+        "chat.activity:read"
+      ],
+      "verification": [
+        "web",
+        "mobile-web",
+        "drawing-probes",
+        "preview",
+        "install",
+        "cycle-series"
+      ],
+      "sdk": "drawing-v1"
+    }
   ]
 }

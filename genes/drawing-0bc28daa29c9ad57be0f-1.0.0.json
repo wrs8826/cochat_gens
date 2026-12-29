@@ -1,0 +1,47 @@
+{
+  "schema": 4,
+  "id": "drawing-0bc28daa29c9ad57be0f",
+  "version": "1.0.0",
+  "title": "消息分布图",
+  "slot": "chat.detail",
+  "source": "chat.activity",
+  "blocks": [
+    {
+      "kind": "draw",
+      "field": "recent",
+      "window": 20,
+      "layers": [
+        {
+          "shape": "rect",
+          "color": "role",
+          "x": "col*60+4",
+          "y": "row*38+6",
+          "w": "52",
+          "h": "28+picked*4"
+        }
+      ],
+      "events": [
+        {
+          "on": "hover",
+          "when": "always",
+          "action": "inspect"
+        },
+        {
+          "on": "leave",
+          "when": "always",
+          "action": "dismiss"
+        },
+        {
+          "on": "click",
+          "when": "always",
+          "action": "toggle"
+        },
+        {
+          "on": "click",
+          "when": "always",
+          "action": "locate"
+        }
+      ]
+    }
+  ]
+}
